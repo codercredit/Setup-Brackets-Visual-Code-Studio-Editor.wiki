@@ -10,76 +10,18 @@
 ### > _**Custom users settings**_
 
 {
-    "workbench.statusBar.visible": true,
-
-    "explorer.openEditors.visible": 0,
-
-    "editor.snippetSuggestions": "top",
-
-    "workbench.sideBar.location": "left",
-
-    "files.trimTrailingWhitespace": true,
-
-    "editor.fontWeight": "400",
-
-    "editor.cursorStyle": "line",
-
-    "git.ignoreMissingGitWarning": true,
-
-    "editor.wordWrap": "on",
-
-    "explorer.confirmDragAndDrop": false,
-
-   "window.zoomLevel": 0,
-
-   "workbench.startupEditor": "newUntitledFile",
-
-   "workbench.iconTheme": "material-icon-theme",
-
-   "editor.multiCursorModifier": "ctrlCmd",
-
-   "editor.formatOnPaste": true,
-
-   "workbench.activityBar.visible": false,
-
-   "editor.fontSize": 18,
-
-   "editor.minimap.enabled": false,
-
-   "liveServer.settings.donotShowInfoMsg": true,
-
-   "liveServer.settings.donotVerifyTags": true,
-
-   "files.autoSave": "off",
-
-"editor.autoIndent": true,
-
-"cSpell.language": "en,en-GB,en-US",
-
-"cSpell.userWords": [
-
-    "Gmail",
-
-    "insta",
-
-    "keyframes",
-
-    "transparrent"
-
-],
-
-"workbench.colorTheme": "Atom One Dark",
-
-}
-
-
-
-{
-  // editor
+  "liveServer.settings.donotShowInfoMsg": true,
+  "liveServer.settings.donotVerifyTags": true,
+  "explorer.openEditors.visible": 0,
+  "workbench.sideBar.location": "left",
+  "explorer.confirmDragAndDrop": false,
+  "window.zoomLevel": 0,
+  "workbench.startupEditor": "newUntitledFile",
   "editor.fontSize": 20,
   "editor.fontFamily": "Fira Code, Operator Mono",
   "editor.fontLigatures": true,
   "editor.wordWrap": "on",
+  "workbench.activityBar.visible": false,
   "editor.minimap.enabled": false,
   "editor.tokenColorCustomizations": {
     "textMateRules": [
@@ -91,10 +33,8 @@
       }
     ]
   },
-  // cursor
   "editor.cursorSmoothCaretAnimation": true,
   "editor.cursorBlinking": "expand",
-  // config related to code formatting
   "editor.defaultFormatter": "esbenp.prettier-vscode",
   "editor.formatOnSave": true,
   "[javascript]": {
@@ -109,13 +49,11 @@
     "source.organizeImports": true
   },
   "eslint.alwaysShowStatus": true,
-  //terminal
   "terminal.integrated.fontSize": 16,
   "terminal.integrated.fontWeight": "normal",
   "terminal.integrated.fontFamily": "Fira Code, Operator Mono",
-  "workbench.colorTheme": "Learn with Sumit Theme",
+  "workbench.colorTheme": "Learn with Sumit - Peace of the eye",
   "workbench.iconTheme": "vscode-icons",
-  // terminal customization
   "workbench.colorCustomizations": {
     "terminal.background": "#1D2021",
     "terminal.foreground": "#A89984",
@@ -141,11 +79,5 @@
   "emmet.includeLanguages": {
     "javascript": "javascriptreact"
   },
-  "emmet.extensionsPath": [
-    ""
-  ]
+  "emmet.extensionsPath": [""]
 }
-
-
-
-
